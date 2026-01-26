@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Pappers.fr Bulk Scraper",
+  "version": "1.0.0",
+  "description": "Bulk scrape search results from pappers.fr and export CSV/JSON.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.pappers.fr/recherche*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
